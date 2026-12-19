@@ -1,5 +1,8 @@
 from fastapi import APIRouter
 
+from app.dependencies import ConfigServiceDep
+from app.schemas.config_schema import QueryConfigResponse
+
 config_router =APIRouter(
     prefix="/api/config",
     tags = ["配置管理接口"]
